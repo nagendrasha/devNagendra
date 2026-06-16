@@ -1,593 +1,979 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-bs-theme="light">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nagendra is a software developer building responsive web applications, APIs, and polished digital experiences with JavaScript, React, Node.js, Python, and SQL.">
-  <meta name="keywords" content="Nagendra, software developer, web developer, frontend developer, backend developer, React, Node.js, Python, portfolio">
-  <meta name="author" content="Nagendra">
-  <meta name="theme-color" content="#0f766e">
-  <meta property="og:title" content="Nagendra | Software Developer">
-  <meta property="og:description" content="Modern portfolio of Nagendra, a software developer focused on clean web experiences and scalable applications.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/profile-nagendra.png">
-  <title>Nagendra | Software Developer Portfolio</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nagendra is a software developer building responsive web applications, APIs, and polished digital experiences with JavaScript, React, Node.js, Python, and SQL."
+    />
+    <meta
+      name="keywords"
+      content="Nagendra, software developer, web developer, frontend developer, backend developer, React, Node.js, Python, portfolio"
+    />
+    <meta name="author" content="Nagendra" />
+    <meta name="theme-color" content="#0f766e" />
+    <meta property="og:title" content="Nagendra | Software Developer" />
+    <meta
+      property="og:description"
+      content="Modern portfolio of Nagendra, a software developer focused on clean web experiences and scalable applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/profile-nagendra.png" />
+    <title>Nagendra | Software Developer Portfolio</title>
 
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://unpkg.com">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Sticky navigation -->
-  <nav class="navbar navbar-expand-lg fixed-top glass-nav" aria-label="Primary navigation">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="#home" aria-label="Nagendra home">
-        <span class="brand-mark">N</span>
-        Nagendra
-      </a>
-
-      <div class="d-flex align-items-center gap-2 order-lg-2">
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
-          <i class="bi bi-moon-stars" aria-hidden="true"></i>
-        </button>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-      </div>
-
-      <div class="collapse navbar-collapse order-lg-1" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <!-- Hero section -->
-    <section class="hero-section section-padding" id="home">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky navigation -->
+    <nav
+      class="navbar navbar-expand-lg fixed-top glass-nav"
+      aria-label="Primary navigation"
+    >
       <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-7" data-aos="fade-up">
-            <span class="section-kicker">Available for meaningful software work</span>
-            <h1 class="hero-title">Nagendra</h1>
-            <p class="hero-subtitle">Software Developer</p>
-            <p class="hero-copy">
-              I build fast, accessible, and maintainable web applications that turn product ideas into dependable user experiences.
-            </p>
-            <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
-              <a class="btn btn-primary btn-lg" href="#contact">
-                <i class="bi bi-send-check me-2" aria-hidden="true"></i>Hire Me
-              </a>
-              <a class="btn btn-outline-primary btn-lg" href="Nagendra-Resume.pdf" download>
-                <i class="bi bi-download me-2" aria-hidden="true"></i>Download Resume
-              </a>
-            </div>
-            <div class="hero-stats row g-3 mt-5" aria-label="Portfolio highlights">
-              <div class="col-4">
-                <strong>3+</strong>
-                <span>Years</span>
-              </div>
-              <div class="col-4">
-                <strong>18+</strong>
-                <span>Projects</span>
-              </div>
-              <div class="col-4">
-                <strong>9</strong>
-                <span>Core Skills</span>
-              </div>
-            </div>
-          </div>
+        <a class="navbar-brand fw-bold" href="#home" aria-label="Nagendra home">
+          <span class="brand-mark">N</span>
+          Nagendra
+        </a>
 
-          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="150">
-            <div class="profile-frame mx-auto">
-              <img src="assets/profile-nagendra.png" class="profile-image" alt="Professional portrait illustration of Nagendra">
-              <div class="floating-badge badge-top">
-                <i class="bi bi-code-slash" aria-hidden="true"></i>
-                Clean Code
-              </div>
-              <div class="floating-badge badge-bottom">
-                <i class="bi bi-lightning-charge" aria-hidden="true"></i>
-                Fast Delivery
-              </div>
-            </div>
-          </div>
+        <div class="d-flex align-items-center gap-2 order-lg-2">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle dark mode"
+          >
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+          </button>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-1" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
         </div>
       </div>
-    </section>
+    </nav>
 
-    <!-- About section -->
-    <section class="section-padding" id="about">
-      <div class="container">
-        <div class="row g-5 align-items-center">
-          <div class="col-lg-5" data-aos="fade-right">
-            <span class="section-kicker">About me</span>
-            <h2 class="section-title">Developer with a product-minded approach.</h2>
-          </div>
-          <div class="col-lg-7" data-aos="fade-left">
-            <p class="lead">
-              I am Nagendra, a software developer focused on building responsive interfaces, reliable backend services, and practical tools that make everyday workflows easier.
-            </p>
-            <p>
-              My work blends strong fundamentals in HTML, CSS, JavaScript, React, Node.js, Python, SQL, and Git with a steady interest in clean architecture, performance, and user-centered design. I enjoy taking ownership from idea to launch, then improving the product with real feedback.
-            </p>
-            <div class="row g-3 mt-3">
-              <div class="col-md-4">
-                <div class="metric-card">
+    <main>
+      <!-- Hero section -->
+      <section class="hero-section section-padding" id="home">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-7" data-aos="fade-up">
+              <span class="section-kicker"
+                >Available for meaningful software work</span
+              >
+              <h1 class="hero-title">Nagendra</h1>
+              <p class="hero-subtitle">Software Developer</p>
+              <p class="hero-copy">
+                I build fast, accessible, and maintainable web applications that
+                turn product ideas into dependable user experiences.
+              </p>
+              <div class="d-flex flex-column flex-sm-row gap-3 mt-4">
+                <a class="btn btn-primary btn-lg" href="#contact">
+                  <i class="bi bi-send-check me-2" aria-hidden="true"></i>Hire
+                  Me
+                </a>
+                <a
+                  class="btn btn-outline-primary btn-lg"
+                  href="Nagendra-Resume.pdf"
+                  download
+                >
+                  <i class="bi bi-download me-2" aria-hidden="true"></i>Download
+                  Resume
+                </a>
+              </div>
+              <div
+                class="hero-stats row g-3 mt-5"
+                aria-label="Portfolio highlights"
+              >
+                <div class="col-4">
                   <strong>3+</strong>
-                  <span>Years of development practice</span>
+                  <span>Years</span>
+                </div>
+                <div class="col-4">
+                  <strong>18+</strong>
+                  <span>Projects</span>
+                </div>
+                <div class="col-4">
+                  <strong>9</strong>
+                  <span>Core Skills</span>
                 </div>
               </div>
-              <div class="col-md-4">
-                <div class="metric-card">
-                  <strong>Full stack</strong>
-                  <span>Frontend, backend, APIs, and databases</span>
+            </div>
+
+            <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="150">
+              <div class="profile-frame mx-auto">
+                <img
+                  src="assets/profile.JPG"
+                  class="profile-image"
+                  alt="Professional portrait illustration of Nagendra"
+                />
+                <div class="floating-badge badge-top">
+                  <i class="bi bi-code-slash" aria-hidden="true"></i>
+                  Clean Code
                 </div>
-              </div>
-              <div class="col-md-4">
-                <div class="metric-card">
-                  <strong>Goal</strong>
-                  <span>Build scalable products with measurable value</span>
+                <div class="floating-badge badge-bottom">
+                  <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                  Fast Delivery
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Skills section -->
-    <section class="section-padding surface-section" id="skills">
-      <div class="container">
-        <div class="section-heading text-center" data-aos="fade-up">
-          <span class="section-kicker">Technical skills</span>
-          <h2 class="section-title">Tools I use to build polished software.</h2>
-        </div>
-
-        <div class="row g-4 mt-2">
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
-            <div class="skill-card">
-              <i class="bi bi-filetype-html"></i>
-              <div>
-                <h3>HTML</h3>
-                <div class="progress" role="progressbar" aria-label="HTML skill level" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 95%"></div>
-                </div>
-              </div>
+      <!-- About section -->
+      <section class="section-padding" id="about">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5" data-aos="fade-right">
+              <span class="section-kicker">About me</span>
+              <h2 class="section-title">
+                Developer with a product-minded approach.
+              </h2>
             </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-            <div class="skill-card">
-              <i class="bi bi-filetype-css"></i>
-              <div>
-                <h3>CSS</h3>
-                <div class="progress" role="progressbar" aria-label="CSS skill level" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 92%"></div>
+            <div class="col-lg-7" data-aos="fade-left">
+              <p class="lead">
+                I am Nagendra, a software developer focused on building
+                responsive interfaces, reliable backend services, and practical
+                tools that make everyday workflows easier.
+              </p>
+              <p>
+                My work blends strong fundamentals in HTML, CSS, JavaScript,
+                React, Node.js, Python, SQL, and Git with a steady interest in
+                clean architecture, performance, and user-centered design. I
+                enjoy taking ownership from idea to launch, then improving the
+                product with real feedback.
+              </p>
+              <div class="row g-3 mt-3">
+                <div class="col-md-4">
+                  <div class="metric-card">
+                    <strong>3+</strong>
+                    <span>Years of development practice</span>
+                  </div>
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="skill-card">
-              <i class="bi bi-bootstrap"></i>
-              <div>
-                <h3>Bootstrap</h3>
-                <div class="progress" role="progressbar" aria-label="Bootstrap skill level" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 90%"></div>
+                <div class="col-md-4">
+                  <div class="metric-card">
+                    <strong>Full stack</strong>
+                    <span>Frontend, backend, APIs, and databases</span>
+                  </div>
                 </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
-            <div class="skill-card">
-              <i class="bi bi-filetype-js"></i>
-              <div>
-                <h3>JavaScript</h3>
-                <div class="progress" role="progressbar" aria-label="JavaScript skill level" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 88%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-            <div class="skill-card">
-              <i class="bi bi-boxes"></i>
-              <div>
-                <h3>React</h3>
-                <div class="progress" role="progressbar" aria-label="React skill level" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 84%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="skill-card">
-              <i class="bi bi-hdd-network"></i>
-              <div>
-                <h3>Node.js</h3>
-                <div class="progress" role="progressbar" aria-label="Node.js skill level" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 82%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up">
-            <div class="skill-card">
-              <i class="bi bi-filetype-py"></i>
-              <div>
-                <h3>Python</h3>
-                <div class="progress" role="progressbar" aria-label="Python skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 80%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-            <div class="skill-card">
-              <i class="bi bi-database-check"></i>
-              <div>
-                <h3>SQL</h3>
-                <div class="progress" role="progressbar" aria-label="SQL skill level" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 78%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-            <div class="skill-card">
-              <i class="bi bi-github"></i>
-              <div>
-                <h3>Git & GitHub</h3>
-                <div class="progress" role="progressbar" aria-label="Git and GitHub skill level" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
-                  <div class="progress-bar" style="width: 86%"></div>
+                <div class="col-md-4">
+                  <div class="metric-card">
+                    <strong>Goal</strong>
+                    <span>Build scalable products with measurable value</span>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Projects section -->
-    <section class="section-padding" id="projects">
-      <div class="container">
-        <div class="section-heading text-center" data-aos="fade-up">
-          <span class="section-kicker">Selected projects</span>
-          <h2 class="section-title">Recent work with practical impact.</h2>
-        </div>
+      <!-- Skills section -->
+      <section class="section-padding surface-section" id="skills">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <span class="section-kicker">Technical skills</span>
+            <h2 class="section-title">
+              Tools I use to build polished software.
+            </h2>
+          </div>
 
-        <div class="row g-4 mt-2">
-          <div class="col-md-6 col-xl-4" data-aos="fade-up">
-            <article class="project-card">
-              <div class="project-visual visual-dashboard" role="img" aria-label="Analytics dashboard project preview">
-                <span></span><span></span><span></span>
+          <div class="row g-4 mt-2">
+            <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+              <div class="skill-card">
+                <i class="bi bi-filetype-html"></i>
+                <div>
+                  <h3>HTML</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="HTML skill level"
+                    aria-valuenow="95"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 95%"></div>
+                  </div>
+                </div>
               </div>
-              <div class="project-body">
-                <h3>Insight Analytics Dashboard</h3>
-                <p>A responsive analytics workspace with reusable charts, filters, and role-ready reporting views.</p>
-                <div class="tech-stack">
-                  <span>React</span><span>Bootstrap</span><span>Node.js</span>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="50"
+            >
+              <div class="skill-card">
+                <i class="bi bi-filetype-css"></i>
+                <div>
+                  <h3>CSS</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="CSS skill level"
+                    aria-valuenow="92"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 92%"></div>
+                  </div>
                 </div>
-                <div class="d-flex gap-2 mt-4">
-                  <a class="btn btn-sm btn-primary" href="#" aria-label="Open Insight Analytics Dashboard live demo">Live Demo</a>
-                  <a class="btn btn-sm btn-outline-primary" href="#" aria-label="Open Insight Analytics Dashboard GitHub repository">GitHub</a>
+              </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="skill-card">
+                <i class="bi bi-bootstrap"></i>
+                <div>
+                  <h3>Bootstrap</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Bootstrap skill level"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 90%"></div>
+                  </div>
                 </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+              <div class="skill-card">
+                <i class="bi bi-filetype-js"></i>
+                <div>
+                  <h3>JavaScript</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="JavaScript skill level"
+                    aria-valuenow="88"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 88%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="50"
+            >
+              <div class="skill-card">
+                <i class="bi bi-boxes"></i>
+                <div>
+                  <h3>React</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="React skill level"
+                    aria-valuenow="84"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 84%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="skill-card">
+                <i class="bi bi-hdd-network"></i>
+                <div>
+                  <h3>Node.js</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Node.js skill level"
+                    aria-valuenow="82"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 82%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-4" data-aos="fade-up">
+              <div class="skill-card">
+                <i class="bi bi-filetype-py"></i>
+                <div>
+                  <h3>Python</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Python skill level"
+                    aria-valuenow="80"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 80%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="50"
+            >
+              <div class="skill-card">
+                <i class="bi bi-database-check"></i>
+                <div>
+                  <h3>SQL</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="SQL skill level"
+                    aria-valuenow="78"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 78%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="skill-card">
+                <i class="bi bi-github"></i>
+                <div>
+                  <h3>Git & GitHub</h3>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Git and GitHub skill level"
+                    aria-valuenow="86"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div class="progress-bar" style="width: 86%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects section -->
+      <section class="section-padding" id="projects">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <span class="section-kicker">Selected projects</span>
+            <h2 class="section-title">Recent work with practical impact.</h2>
+          </div>
+
+          <div class="row g-4 mt-2">
+            <div class="col-md-6 col-xl-4" data-aos="fade-up">
+              <article class="project-card">
+                <div
+                  class="project-visual visual-dashboard"
+                  role="img"
+                  aria-label="Analytics dashboard project preview"
+                >
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="project-body">
+                  <h3>Insight Analytics Dashboard</h3>
+                  <p>
+                    A responsive analytics workspace with reusable charts,
+                    filters, and role-ready reporting views.
+                  </p>
+                  <div class="tech-stack">
+                    <span>React</span><span>Bootstrap</span><span>Node.js</span>
+                  </div>
+                  <div class="d-flex gap-2 mt-4">
+                    <a
+                      class="btn btn-sm btn-primary"
+                      href="#"
+                      aria-label="Open Insight Analytics Dashboard live demo"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="btn btn-sm btn-outline-primary"
+                      href="#"
+                      aria-label="Open Insight Analytics Dashboard GitHub repository"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div
+              class="col-md-6 col-xl-4"
+              data-aos="fade-up"
+              data-aos-delay="75"
+            >
+              <article class="project-card">
+                <div
+                  class="project-visual visual-commerce"
+                  role="img"
+                  aria-label="Commerce platform project preview"
+                >
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="project-body">
+                  <h3>Commerce API Platform</h3>
+                  <p>
+                    A secure backend service for products, carts, orders,
+                    authentication, and payment-ready workflows.
+                  </p>
+                  <div class="tech-stack">
+                    <span>Node.js</span><span>SQL</span><span>API</span>
+                  </div>
+                  <div class="d-flex gap-2 mt-4">
+                    <a
+                      class="btn btn-sm btn-primary"
+                      href="#"
+                      aria-label="Open Commerce API Platform live demo"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="btn btn-sm btn-outline-primary"
+                      href="#"
+                      aria-label="Open Commerce API Platform GitHub repository"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div
+              class="col-md-6 col-xl-4"
+              data-aos="fade-up"
+              data-aos-delay="150"
+            >
+              <article class="project-card">
+                <div
+                  class="project-visual visual-automation"
+                  role="img"
+                  aria-label="Workflow automation project preview"
+                >
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="project-body">
+                  <h3>Workflow Automation Suite</h3>
+                  <p>
+                    Python-powered automation tools for data cleanup, scheduled
+                    reports, and operational task tracking.
+                  </p>
+                  <div class="tech-stack">
+                    <span>Python</span><span>SQL</span><span>GitHub</span>
+                  </div>
+                  <div class="d-flex gap-2 mt-4">
+                    <a
+                      class="btn btn-sm btn-primary"
+                      href="#"
+                      aria-label="Open Workflow Automation Suite live demo"
+                      >Live Demo</a
+                    >
+                    <a
+                      class="btn btn-sm btn-outline-primary"
+                      href="#"
+                      aria-label="Open Workflow Automation Suite GitHub repository"
+                      >GitHub</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience section -->
+      <section class="section-padding surface-section" id="experience">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <span class="section-kicker">Experience</span>
+            <h2 class="section-title">A timeline of focused growth.</h2>
+          </div>
+
+          <div class="timeline mt-5">
+            <article class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024 - Present</span>
+                <h3>Software Developer</h3>
+                <p class="company">Independent Projects</p>
+                <p>
+                  Designed responsive interfaces, integrated REST APIs, improved
+                  page performance, and shipped maintainable features using
+                  modern JavaScript workflows.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 - 2024</span>
+                <h3>Frontend Developer</h3>
+                <p class="company">Web Application Practice</p>
+                <p>
+                  Built mobile-first layouts, reusable UI components, accessible
+                  forms, and Bootstrap-based pages for dashboards, landing
+                  pages, and internal tools.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item" data-aos="fade-up">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2021 - 2022</span>
+                <h3>Developer Trainee</h3>
+                <p class="company">Programming Foundations</p>
+                <p>
+                  Strengthened fundamentals in Python, SQL, Git, data
+                  structures, debugging, and collaborative development
+                  practices.
+                </p>
               </div>
             </article>
           </div>
+        </div>
+      </section>
 
-          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="75">
-            <article class="project-card">
-              <div class="project-visual visual-commerce" role="img" aria-label="Commerce platform project preview">
-                <span></span><span></span><span></span>
+      <!-- Education section -->
+      <section class="section-padding" id="education">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5" data-aos="fade-right">
+              <span class="section-kicker">Education</span>
+              <h2 class="section-title">
+                Academic foundation and continuous learning.
+              </h2>
+            </div>
+            <div class="col-lg-7">
+              <div class="education-list">
+                <article class="education-item" data-aos="fade-left">
+                  <i class="bi bi-mortarboard"></i>
+                  <div>
+                    <h3>Bachelor's Degree in Computer Science</h3>
+                    <p>
+                      Core studies in programming, databases, web technologies,
+                      algorithms, and software engineering.
+                    </p>
+                  </div>
+                </article>
+                <article
+                  class="education-item"
+                  data-aos="fade-left"
+                  data-aos-delay="75"
+                >
+                  <i class="bi bi-award"></i>
+                  <div>
+                    <h3>Full Stack Web Development Certification</h3>
+                    <p>
+                      Hands-on projects covering responsive design, JavaScript,
+                      React, Node.js, APIs, and deployment basics.
+                    </p>
+                  </div>
+                </article>
+                <article
+                  class="education-item"
+                  data-aos="fade-left"
+                  data-aos-delay="150"
+                >
+                  <i class="bi bi-journal-code"></i>
+                  <div>
+                    <h3>Modern JavaScript and Git Courses</h3>
+                    <p>
+                      Continued learning in ES modules, asynchronous code,
+                      version control workflows, and maintainable frontend
+                      patterns.
+                    </p>
+                  </div>
+                </article>
               </div>
-              <div class="project-body">
-                <h3>Commerce API Platform</h3>
-                <p>A secure backend service for products, carts, orders, authentication, and payment-ready workflows.</p>
-                <div class="tech-stack">
-                  <span>Node.js</span><span>SQL</span><span>API</span>
-                </div>
-                <div class="d-flex gap-2 mt-4">
-                  <a class="btn btn-sm btn-primary" href="#" aria-label="Open Commerce API Platform live demo">Live Demo</a>
-                  <a class="btn btn-sm btn-outline-primary" href="#" aria-label="Open Commerce API Platform GitHub repository">GitHub</a>
-                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services section -->
+      <section class="section-padding surface-section" id="services">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <span class="section-kicker">Services</span>
+            <h2 class="section-title">
+              How I can help your product move faster.
+            </h2>
+          </div>
+
+          <div class="row g-4 mt-2">
+            <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+              <div class="service-card">
+                <i class="bi bi-window-stack"></i>
+                <h3>Web Development</h3>
+                <p>
+                  Responsive websites and web apps with clean structure, fast
+                  load times, and SEO-friendly markup.
+                </p>
               </div>
-            </article>
-          </div>
-
-          <div class="col-md-6 col-xl-4" data-aos="fade-up" data-aos-delay="150">
-            <article class="project-card">
-              <div class="project-visual visual-automation" role="img" aria-label="Workflow automation project preview">
-                <span></span><span></span><span></span>
+            </div>
+            <div
+              class="col-sm-6 col-lg-3"
+              data-aos="fade-up"
+              data-aos-delay="75"
+            >
+              <div class="service-card">
+                <i class="bi bi-palette"></i>
+                <h3>Frontend Development</h3>
+                <p>
+                  Modern interfaces built with HTML, CSS, Bootstrap, JavaScript,
+                  and React component patterns.
+                </p>
               </div>
-              <div class="project-body">
-                <h3>Workflow Automation Suite</h3>
-                <p>Python-powered automation tools for data cleanup, scheduled reports, and operational task tracking.</p>
-                <div class="tech-stack">
-                  <span>Python</span><span>SQL</span><span>GitHub</span>
-                </div>
-                <div class="d-flex gap-2 mt-4">
-                  <a class="btn btn-sm btn-primary" href="#" aria-label="Open Workflow Automation Suite live demo">Live Demo</a>
-                  <a class="btn btn-sm btn-outline-primary" href="#" aria-label="Open Workflow Automation Suite GitHub repository">GitHub</a>
-                </div>
+            </div>
+            <div
+              class="col-sm-6 col-lg-3"
+              data-aos="fade-up"
+              data-aos-delay="150"
+            >
+              <div class="service-card">
+                <i class="bi bi-server"></i>
+                <h3>Backend Development</h3>
+                <p>
+                  APIs, data models, authentication flows, and reliable backend
+                  logic for practical product needs.
+                </p>
               </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience section -->
-    <section class="section-padding surface-section" id="experience">
-      <div class="container">
-        <div class="section-heading text-center" data-aos="fade-up">
-          <span class="section-kicker">Experience</span>
-          <h2 class="section-title">A timeline of focused growth.</h2>
-        </div>
-
-        <div class="timeline mt-5">
-          <article class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2024 - Present</span>
-              <h3>Software Developer</h3>
-              <p class="company">Independent Projects</p>
-              <p>Designed responsive interfaces, integrated REST APIs, improved page performance, and shipped maintainable features using modern JavaScript workflows.</p>
             </div>
-          </article>
-          <article class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2022 - 2024</span>
-              <h3>Frontend Developer</h3>
-              <p class="company">Web Application Practice</p>
-              <p>Built mobile-first layouts, reusable UI components, accessible forms, and Bootstrap-based pages for dashboards, landing pages, and internal tools.</p>
-            </div>
-          </article>
-          <article class="timeline-item" data-aos="fade-up">
-            <div class="timeline-dot"></div>
-            <div class="timeline-content">
-              <span class="timeline-date">2021 - 2022</span>
-              <h3>Developer Trainee</h3>
-              <p class="company">Programming Foundations</p>
-              <p>Strengthened fundamentals in Python, SQL, Git, data structures, debugging, and collaborative development practices.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education section -->
-    <section class="section-padding" id="education">
-      <div class="container">
-        <div class="row g-4 align-items-stretch">
-          <div class="col-lg-5" data-aos="fade-right">
-            <span class="section-kicker">Education</span>
-            <h2 class="section-title">Academic foundation and continuous learning.</h2>
-          </div>
-          <div class="col-lg-7">
-            <div class="education-list">
-              <article class="education-item" data-aos="fade-left">
-                <i class="bi bi-mortarboard"></i>
-                <div>
-                  <h3>Bachelor's Degree in Computer Science</h3>
-                  <p>Core studies in programming, databases, web technologies, algorithms, and software engineering.</p>
-                </div>
-              </article>
-              <article class="education-item" data-aos="fade-left" data-aos-delay="75">
-                <i class="bi bi-award"></i>
-                <div>
-                  <h3>Full Stack Web Development Certification</h3>
-                  <p>Hands-on projects covering responsive design, JavaScript, React, Node.js, APIs, and deployment basics.</p>
-                </div>
-              </article>
-              <article class="education-item" data-aos="fade-left" data-aos-delay="150">
-                <i class="bi bi-journal-code"></i>
-                <div>
-                  <h3>Modern JavaScript and Git Courses</h3>
-                  <p>Continued learning in ES modules, asynchronous code, version control workflows, and maintainable frontend patterns.</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services section -->
-    <section class="section-padding surface-section" id="services">
-      <div class="container">
-        <div class="section-heading text-center" data-aos="fade-up">
-          <span class="section-kicker">Services</span>
-          <h2 class="section-title">How I can help your product move faster.</h2>
-        </div>
-
-        <div class="row g-4 mt-2">
-          <div class="col-sm-6 col-lg-3" data-aos="fade-up">
-            <div class="service-card">
-              <i class="bi bi-window-stack"></i>
-              <h3>Web Development</h3>
-              <p>Responsive websites and web apps with clean structure, fast load times, and SEO-friendly markup.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="75">
-            <div class="service-card">
-              <i class="bi bi-palette"></i>
-              <h3>Frontend Development</h3>
-              <p>Modern interfaces built with HTML, CSS, Bootstrap, JavaScript, and React component patterns.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="150">
-            <div class="service-card">
-              <i class="bi bi-server"></i>
-              <h3>Backend Development</h3>
-              <p>APIs, data models, authentication flows, and reliable backend logic for practical product needs.</p>
-            </div>
-          </div>
-          <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="225">
-            <div class="service-card">
-              <i class="bi bi-plug"></i>
-              <h3>API Integration</h3>
-              <p>Third-party integrations, REST endpoints, automation hooks, and smooth data exchange between systems.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Testimonials section -->
-    <section class="section-padding" id="testimonials">
-      <div class="container">
-        <div class="section-heading text-center" data-aos="fade-up">
-          <span class="section-kicker">Testimonials</span>
-          <h2 class="section-title">What collaborators appreciate.</h2>
-        </div>
-
-        <div id="testimonialCarousel" class="carousel slide testimonial-carousel mt-4" data-bs-ride="carousel" data-aos="fade-up">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
-            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
-            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
-          </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <blockquote>
-                "Nagendra brings clarity to complex requirements and delivers interfaces that feel polished from the first review."
-              </blockquote>
-              <p>Priya Sharma, Product Lead</p>
-            </div>
-            <div class="carousel-item">
-              <blockquote>
-                "His code is readable, his communication is steady, and he cares about details that make products feel reliable."
-              </blockquote>
-              <p>Rahul Mehta, Senior Developer</p>
-            </div>
-            <div class="carousel-item">
-              <blockquote>
-                "Nagendra quickly understood our workflow and built a responsive solution that saved the team hours every week."
-              </blockquote>
-              <p>Ananya Rao, Operations Manager</p>
-            </div>
-          </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next testimonial">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact section -->
-    <section class="section-padding contact-section" id="contact">
-      <div class="container">
-        <div class="row g-5">
-          <div class="col-lg-5" data-aos="fade-right">
-            <span class="section-kicker">Contact</span>
-            <h2 class="section-title">Let's build something useful.</h2>
-            <p class="contact-copy">Share a role, project, or collaboration idea. I will get back with a thoughtful response.</p>
-
-            <div class="contact-list">
-              <a href="mailto:nagendra@example.com">
-                <i class="bi bi-envelope"></i>
-                nagendra@example.com
-              </a>
-              <a href="tel:+919876543210">
-                <i class="bi bi-telephone"></i>
-                +91 98765 43210
-              </a>
-              <span>
-                <i class="bi bi-geo-alt"></i>
-                India
-              </span>
-            </div>
-
-            <div class="social-links mt-4" aria-label="Social media links">
-              <a href="#" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
-              <a href="#" aria-label="GitHub profile"><i class="bi bi-github"></i></a>
-              <a href="#" aria-label="Twitter X profile"><i class="bi bi-twitter-x"></i></a>
-            </div>
-          </div>
-
-          <div class="col-lg-7" data-aos="fade-left">
-            <form class="contact-form needs-validation" id="contactForm" novalidate>
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="name" class="form-label">Name</label>
-                  <input type="text" class="form-control" id="name" name="name" placeholder="Your name" required>
-                  <div class="invalid-feedback">Please enter your name.</div>
-                </div>
-                <div class="col-md-6">
-                  <label for="email" class="form-label">Email</label>
-                  <input type="email" class="form-control" id="email" name="email" placeholder="you@example.com" required>
-                  <div class="invalid-feedback">Please enter a valid email address.</div>
-                </div>
-                <div class="col-12">
-                  <label for="subject" class="form-label">Subject</label>
-                  <input type="text" class="form-control" id="subject" name="subject" placeholder="Project or role" required>
-                  <div class="invalid-feedback">Please add a subject.</div>
-                </div>
-                <div class="col-12">
-                  <label for="message" class="form-label">Message</label>
-                  <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell me a little about what you need" required minlength="12"></textarea>
-                  <div class="invalid-feedback">Please write a message with at least 12 characters.</div>
-                </div>
-                <div class="col-12">
-                  <button class="btn btn-primary btn-lg w-100" type="submit">
-                    <i class="bi bi-send me-2" aria-hidden="true"></i>Send Message
-                  </button>
-                </div>
+            <div
+              class="col-sm-6 col-lg-3"
+              data-aos="fade-up"
+              data-aos-delay="225"
+            >
+              <div class="service-card">
+                <i class="bi bi-plug"></i>
+                <h3>API Integration</h3>
+                <p>
+                  Third-party integrations, REST endpoints, automation hooks,
+                  and smooth data exchange between systems.
+                </p>
               </div>
-              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-            </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials section -->
+      <section class="section-padding" id="testimonials">
+        <div class="container">
+          <div class="section-heading text-center" data-aos="fade-up">
+            <span class="section-kicker">Testimonials</span>
+            <h2 class="section-title">What collaborators appreciate.</h2>
+          </div>
+
+          <div
+            id="testimonialCarousel"
+            class="carousel slide testimonial-carousel mt-4"
+            data-bs-ride="carousel"
+            data-aos="fade-up"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Testimonial 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="1"
+                aria-label="Testimonial 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimonialCarousel"
+                data-bs-slide-to="2"
+                aria-label="Testimonial 3"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <blockquote>
+                  "Nagendra brings clarity to complex requirements and delivers
+                  interfaces that feel polished from the first review."
+                </blockquote>
+                <p>Priya Sharma, Product Lead</p>
+              </div>
+              <div class="carousel-item">
+                <blockquote>
+                  "His code is readable, his communication is steady, and he
+                  cares about details that make products feel reliable."
+                </blockquote>
+                <p>Rahul Mehta, Senior Developer</p>
+              </div>
+              <div class="carousel-item">
+                <blockquote>
+                  "Nagendra quickly understood our workflow and built a
+                  responsive solution that saved the team hours every week."
+                </blockquote>
+                <p>Ananya Rao, Operations Manager</p>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="prev"
+              aria-label="Previous testimonial"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#testimonialCarousel"
+              data-bs-slide="next"
+              aria-label="Next testimonial"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="section-padding contact-section" id="contact">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-5" data-aos="fade-right">
+              <span class="section-kicker">Contact</span>
+              <h2 class="section-title">Let's build something useful.</h2>
+              <p class="contact-copy">
+                Share a role, project, or collaboration idea. I will get back
+                with a thoughtful response.
+              </p>
+
+              <div class="contact-list">
+                <a href="mailto:nagendra@example.com">
+                  <i class="bi bi-envelope"></i>
+                  nagendra@example.com
+                </a>
+                <a href="tel:+919876543210">
+                  <i class="bi bi-telephone"></i>
+                  +91 98765 43210
+                </a>
+                <span>
+                  <i class="bi bi-geo-alt"></i>
+                  India
+                </span>
+              </div>
+
+              <div class="social-links mt-4" aria-label="Social media links">
+                <a href="#" aria-label="LinkedIn profile"
+                  ><i class="bi bi-linkedin"></i
+                ></a>
+                <a href="#" aria-label="GitHub profile"
+                  ><i class="bi bi-github"></i
+                ></a>
+                <a href="#" aria-label="Twitter X profile"
+                  ><i class="bi bi-twitter-x"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="col-lg-7" data-aos="fade-left">
+              <form
+                class="contact-form needs-validation"
+                id="contactForm"
+                novalidate
+              >
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Please enter a valid email address.
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="subject"
+                      name="subject"
+                      placeholder="Project or role"
+                      required
+                    />
+                    <div class="invalid-feedback">Please add a subject.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Tell me a little about what you need"
+                      required
+                      minlength="12"
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Please write a message with at least 12 characters.
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-primary btn-lg w-100" type="submit">
+                      <i class="bi bi-send me-2" aria-hidden="true"></i>Send
+                      Message
+                    </button>
+                  </div>
+                </div>
+                <p
+                  class="form-status"
+                  id="formStatus"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-4">
+            <a class="footer-brand" href="#home"
+              ><span class="brand-mark">N</span>Nagendra</a
+            >
+            <p class="mb-0 mt-2">
+              &copy; <span id="year"></span> Nagendra. All rights reserved.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <nav class="footer-links" aria-label="Footer quick links">
+              <a href="#about">About</a>
+              <a href="#projects">Projects</a>
+              <a href="#services">Services</a>
+              <a href="#contact">Contact</a>
+            </nav>
+          </div>
+          <div class="col-lg-4">
+            <div
+              class="social-links justify-content-lg-end"
+              aria-label="Footer social media links"
+            >
+              <a href="#" aria-label="LinkedIn profile"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+              <a href="#" aria-label="GitHub profile"
+                ><i class="bi bi-github"></i
+              ></a>
+              <a href="#" aria-label="Twitter X profile"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+            </div>
           </div>
         </div>
       </div>
-    </section>
-  </main>
+    </footer>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-4">
-          <a class="footer-brand" href="#home"><span class="brand-mark">N</span>Nagendra</a>
-          <p class="mb-0 mt-2">&copy; <span id="year"></span> Nagendra. All rights reserved.</p>
-        </div>
-        <div class="col-lg-4">
-          <nav class="footer-links" aria-label="Footer quick links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
-          </nav>
-        </div>
-        <div class="col-lg-4">
-          <div class="social-links justify-content-lg-end" aria-label="Footer social media links">
-            <a href="#" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
-            <a href="#" aria-label="GitHub profile"><i class="bi bi-github"></i></a>
-            <a href="#" aria-label="Twitter X profile"><i class="bi bi-twitter-x"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
+    <button
+      class="scroll-top"
+      id="scrollTop"
+      type="button"
+      aria-label="Scroll to top"
+    >
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
 
-  <button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll to top">
-    <i class="bi bi-arrow-up" aria-hidden="true"></i>
-  </button>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script src="script.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
 </html>
